@@ -1,4 +1,7 @@
 # Course recommendations
+
+**Slides:** https://drive.google.com/file/d/1-X1cMydLzYP5JeN7bStWrey4rzR7N_Pt/view?usp=sharing
+
 **Question:** should the course page suggest similar courses or the most popular ones?
 
 **Answer:** similar courses. They found a hidden liked course for 39 of 50 learners, against 18 of 50 for popular courses.
